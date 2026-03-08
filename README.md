@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # full_flutter_roadmap
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Flutter-App-Developement-Roadmap
+>>>>>>> 105c2118265d0d8f45b4bc3d351be84e5e09beff
